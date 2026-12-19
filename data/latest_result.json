@@ -1,14 +1,20 @@
 {
-  "timestamp": "2026-12-19T04:51:20.573644+00:00",
+  "timestamp": "2026-12-19T10:36:16.099127+00:00",
   "system": "Northern Pakistan Glacial Flood and Landslide Watch",
   "data_sources": [
     "NASA POWER Hourly API",
     "Open-Meteo Forecast API"
   ],
   "combined_risk": {
-    "risk_level": "NORMAL",
-    "score": 3.0,
+    "risk_level": "WATCH",
+    "score": 4.0,
     "reasons": [
+      {
+        "agent": "ValleyRisk_Hunza_Gojal",
+        "risk": "WATCH",
+        "weighted_score": 1.0,
+        "summary": "Hunza_Gojal score 4.2"
+      },
       {
         "agent": "ValleyRisk_Ishkoman",
         "risk": "WATCH",
@@ -51,40 +57,55 @@
         {
           "agent": "ForecastHeatAgent",
           "risk": "NORMAL",
-          "forecast_max_temperature_48h_c": -0.8,
-          "summary": "Forecast maximum temperature in next 48h: -0.8 C"
+          "forecast_max_temperature_48h_c": -0.6,
+          "summary": "Forecast maximum temperature in next 48h: -0.6 C"
         },
         {
           "agent": "ForecastRainfallAgent",
-          "risk": "NORMAL",
-          "forecast_rainfall_48h_mm": 19.5,
-          "summary": "Forecast precipitation in next 48h: 19.5 mm"
+          "risk": "WATCH",
+          "forecast_rainfall_48h_mm": 25.0,
+          "summary": "Forecast precipitation in next 48h: 25.0 mm"
         },
         {
           "agent": "SnowMeltForecastAgent",
           "risk": "NORMAL",
-          "forecast_max_temperature_48h_c": -0.8,
-          "forecast_snow_depth_max_m": 1.45,
-          "forecast_snowfall_total_cm": 13.72,
-          "summary": "Melt proxy: max temp -0.8 C, snow depth 1.45 m, snowfall 13.72 cm"
+          "forecast_max_temperature_48h_c": -0.6,
+          "forecast_snow_depth_max_m": 1.51,
+          "forecast_snowfall_total_cm": 17.64,
+          "summary": "Melt proxy: max temp -0.6 C, snow depth 1.51 m, snowfall 17.64 cm"
         },
         {
           "agent": "FloodRiskAgent",
           "risk": "NORMAL",
-          "combined_trigger_points": 0,
+          "combined_trigger_points": 1,
           "summary": "Flood risk from observed rainfall + forecast rainfall + snow/glacier melt proxy"
         },
         {
           "agent": "LandslideRiskAgent",
-          "risk": "NORMAL",
-          "combined_trigger_points": 0,
+          "risk": "WATCH",
+          "combined_trigger_points": 1,
           "summary": "Landslide trigger proxy from recent and forecast rainfall"
         }
       ],
       "combined_risk": {
-        "risk_level": "NORMAL",
-        "score": 0.0,
-        "reasons": []
+        "risk_level": "WATCH",
+        "score": 4.2,
+        "reasons": [
+          {
+            "agent": "ForecastRainfallAgent",
+            "risk": "WATCH",
+            "weighted_score": 2.0,
+            "summary": "Forecast precipitation in next 48h: 25.0 mm",
+            "valley": "Hunza_Gojal"
+          },
+          {
+            "agent": "LandslideRiskAgent",
+            "risk": "WATCH",
+            "weighted_score": 2.2,
+            "summary": "Landslide trigger proxy from recent and forecast rainfall",
+            "valley": "Hunza_Gojal"
+          }
+        ]
       }
     },
     {
@@ -108,22 +129,22 @@
         {
           "agent": "ForecastHeatAgent",
           "risk": "NORMAL",
-          "forecast_max_temperature_48h_c": 2.5,
-          "summary": "Forecast maximum temperature in next 48h: 2.5 C"
+          "forecast_max_temperature_48h_c": 2.7,
+          "summary": "Forecast maximum temperature in next 48h: 2.7 C"
         },
         {
           "agent": "ForecastRainfallAgent",
           "risk": "NORMAL",
-          "forecast_rainfall_48h_mm": 14.8,
-          "summary": "Forecast precipitation in next 48h: 14.8 mm"
+          "forecast_rainfall_48h_mm": 17.9,
+          "summary": "Forecast precipitation in next 48h: 17.9 mm"
         },
         {
           "agent": "SnowMeltForecastAgent",
           "risk": "NORMAL",
-          "forecast_max_temperature_48h_c": 2.5,
-          "forecast_snow_depth_max_m": 0.95,
-          "forecast_snowfall_total_cm": 4.13,
-          "summary": "Melt proxy: max temp 2.5 C, snow depth 0.95 m, snowfall 4.13 cm"
+          "forecast_max_temperature_48h_c": 2.7,
+          "forecast_snow_depth_max_m": 0.94,
+          "forecast_snowfall_total_cm": 3.01,
+          "summary": "Melt proxy: max temp 2.7 C, snow depth 0.94 m, snowfall 3.01 cm"
         },
         {
           "agent": "FloodRiskAgent",
@@ -165,22 +186,22 @@
         {
           "agent": "ForecastHeatAgent",
           "risk": "NORMAL",
-          "forecast_max_temperature_48h_c": -17.6,
-          "summary": "Forecast maximum temperature in next 48h: -17.6 C"
+          "forecast_max_temperature_48h_c": -17.2,
+          "summary": "Forecast maximum temperature in next 48h: -17.2 C"
         },
         {
           "agent": "ForecastRainfallAgent",
           "risk": "WATCH",
-          "forecast_rainfall_48h_mm": 32.1,
-          "summary": "Forecast precipitation in next 48h: 32.1 mm"
+          "forecast_rainfall_48h_mm": 34.4,
+          "summary": "Forecast precipitation in next 48h: 34.4 mm"
         },
         {
           "agent": "SnowMeltForecastAgent",
           "risk": "NORMAL",
-          "forecast_max_temperature_48h_c": -17.6,
-          "forecast_snow_depth_max_m": 3.24,
-          "forecast_snowfall_total_cm": 22.47,
-          "summary": "Melt proxy: max temp -17.6 C, snow depth 3.24 m, snowfall 22.47 cm"
+          "forecast_max_temperature_48h_c": -17.2,
+          "forecast_snow_depth_max_m": 3.26,
+          "forecast_snowfall_total_cm": 24.22,
+          "summary": "Melt proxy: max temp -17.2 C, snow depth 3.26 m, snowfall 24.22 cm"
         },
         {
           "agent": "FloodRiskAgent",
@@ -203,7 +224,7 @@
             "agent": "ForecastRainfallAgent",
             "risk": "WATCH",
             "weighted_score": 2.0,
-            "summary": "Forecast precipitation in next 48h: 32.1 mm",
+            "summary": "Forecast precipitation in next 48h: 34.4 mm",
             "valley": "Ishkoman"
           },
           {
@@ -237,22 +258,22 @@
         {
           "agent": "ForecastHeatAgent",
           "risk": "NORMAL",
-          "forecast_max_temperature_48h_c": 0.8,
-          "summary": "Forecast maximum temperature in next 48h: 0.8 C"
+          "forecast_max_temperature_48h_c": 1.1,
+          "summary": "Forecast maximum temperature in next 48h: 1.1 C"
         },
         {
           "agent": "ForecastRainfallAgent",
           "risk": "WATCH",
-          "forecast_rainfall_48h_mm": 22.8,
-          "summary": "Forecast precipitation in next 48h: 22.8 mm"
+          "forecast_rainfall_48h_mm": 27.9,
+          "summary": "Forecast precipitation in next 48h: 27.9 mm"
         },
         {
           "agent": "SnowMeltForecastAgent",
           "risk": "NORMAL",
-          "forecast_max_temperature_48h_c": 0.8,
-          "forecast_snow_depth_max_m": 0.93,
-          "forecast_snowfall_total_cm": 15.61,
-          "summary": "Melt proxy: max temp 0.8 C, snow depth 0.93 m, snowfall 15.61 cm"
+          "forecast_max_temperature_48h_c": 1.1,
+          "forecast_snow_depth_max_m": 0.95,
+          "forecast_snowfall_total_cm": 18.62,
+          "summary": "Melt proxy: max temp 1.1 C, snow depth 0.95 m, snowfall 18.62 cm"
         },
         {
           "agent": "FloodRiskAgent",
@@ -275,7 +296,7 @@
             "agent": "ForecastRainfallAgent",
             "risk": "WATCH",
             "weighted_score": 2.0,
-            "summary": "Forecast precipitation in next 48h: 22.8 mm",
+            "summary": "Forecast precipitation in next 48h: 27.9 mm",
             "valley": "Yasin"
           },
           {
@@ -309,22 +330,22 @@
         {
           "agent": "ForecastHeatAgent",
           "risk": "NORMAL",
-          "forecast_max_temperature_48h_c": 5.2,
-          "summary": "Forecast maximum temperature in next 48h: 5.2 C"
+          "forecast_max_temperature_48h_c": 5.1,
+          "summary": "Forecast maximum temperature in next 48h: 5.1 C"
         },
         {
           "agent": "ForecastRainfallAgent",
           "risk": "NORMAL",
-          "forecast_rainfall_48h_mm": 10.5,
-          "summary": "Forecast precipitation in next 48h: 10.5 mm"
+          "forecast_rainfall_48h_mm": 10.8,
+          "summary": "Forecast precipitation in next 48h: 10.8 mm"
         },
         {
           "agent": "SnowMeltForecastAgent",
           "risk": "WATCH",
-          "forecast_max_temperature_48h_c": 5.2,
+          "forecast_max_temperature_48h_c": 5.1,
           "forecast_snow_depth_max_m": 0.17,
-          "forecast_snowfall_total_cm": 2.24,
-          "summary": "Melt proxy: max temp 5.2 C, snow depth 0.17 m, snowfall 2.24 cm"
+          "forecast_snowfall_total_cm": 2.31,
+          "summary": "Melt proxy: max temp 5.1 C, snow depth 0.17 m, snowfall 2.31 cm"
         },
         {
           "agent": "FloodRiskAgent",
@@ -347,7 +368,7 @@
             "agent": "SnowMeltForecastAgent",
             "risk": "WATCH",
             "weighted_score": 1.7,
-            "summary": "Melt proxy: max temp 5.2 C, snow depth 0.17 m, snowfall 2.24 cm",
+            "summary": "Melt proxy: max temp 5.1 C, snow depth 0.17 m, snowfall 2.31 cm",
             "valley": "Shigar"
           }
         ]
@@ -374,22 +395,22 @@
         {
           "agent": "ForecastHeatAgent",
           "risk": "NORMAL",
-          "forecast_max_temperature_48h_c": -0.7,
-          "summary": "Forecast maximum temperature in next 48h: -0.7 C"
+          "forecast_max_temperature_48h_c": -0.6,
+          "summary": "Forecast maximum temperature in next 48h: -0.6 C"
         },
         {
           "agent": "ForecastRainfallAgent",
           "risk": "NORMAL",
-          "forecast_rainfall_48h_mm": 14.6,
-          "summary": "Forecast precipitation in next 48h: 14.6 mm"
+          "forecast_rainfall_48h_mm": 14.1,
+          "summary": "Forecast precipitation in next 48h: 14.1 mm"
         },
         {
           "agent": "SnowMeltForecastAgent",
           "risk": "NORMAL",
-          "forecast_max_temperature_48h_c": -0.7,
-          "forecast_snow_depth_max_m": 0.19,
-          "forecast_snowfall_total_cm": 10.15,
-          "summary": "Melt proxy: max temp -0.7 C, snow depth 0.19 m, snowfall 10.15 cm"
+          "forecast_max_temperature_48h_c": -0.6,
+          "forecast_snow_depth_max_m": 0.2,
+          "forecast_snowfall_total_cm": 9.94,
+          "summary": "Melt proxy: max temp -0.6 C, snow depth 0.2 m, snowfall 9.94 cm"
         },
         {
           "agent": "FloodRiskAgent",
@@ -431,22 +452,22 @@
         {
           "agent": "ForecastHeatAgent",
           "risk": "NORMAL",
-          "forecast_max_temperature_48h_c": -2.4,
-          "summary": "Forecast maximum temperature in next 48h: -2.4 C"
+          "forecast_max_temperature_48h_c": -2.0,
+          "summary": "Forecast maximum temperature in next 48h: -2.0 C"
         },
         {
           "agent": "ForecastRainfallAgent",
           "risk": "NORMAL",
-          "forecast_rainfall_48h_mm": 9.2,
-          "summary": "Forecast precipitation in next 48h: 9.2 mm"
+          "forecast_rainfall_48h_mm": 9.1,
+          "summary": "Forecast precipitation in next 48h: 9.1 mm"
         },
         {
           "agent": "SnowMeltForecastAgent",
           "risk": "NORMAL",
-          "forecast_max_temperature_48h_c": -2.4,
-          "forecast_snow_depth_max_m": 0.2,
-          "forecast_snowfall_total_cm": 6.51,
-          "summary": "Melt proxy: max temp -2.4 C, snow depth 0.2 m, snowfall 6.51 cm"
+          "forecast_max_temperature_48h_c": -2.0,
+          "forecast_snow_depth_max_m": 0.21,
+          "forecast_snowfall_total_cm": 6.37,
+          "summary": "Melt proxy: max temp -2.0 C, snow depth 0.21 m, snowfall 6.37 cm"
         },
         {
           "agent": "FloodRiskAgent",
@@ -494,16 +515,16 @@
         {
           "agent": "ForecastRainfallAgent",
           "risk": "WATCH",
-          "forecast_rainfall_48h_mm": 22.4,
-          "summary": "Forecast precipitation in next 48h: 22.4 mm"
+          "forecast_rainfall_48h_mm": 25.2,
+          "summary": "Forecast precipitation in next 48h: 25.2 mm"
         },
         {
           "agent": "SnowMeltForecastAgent",
           "risk": "NORMAL",
           "forecast_max_temperature_48h_c": 1.9,
           "forecast_snow_depth_max_m": 0.61,
-          "forecast_snowfall_total_cm": 15.61,
-          "summary": "Melt proxy: max temp 1.9 C, snow depth 0.61 m, snowfall 15.61 cm"
+          "forecast_snowfall_total_cm": 17.36,
+          "summary": "Melt proxy: max temp 1.9 C, snow depth 0.61 m, snowfall 17.36 cm"
         },
         {
           "agent": "FloodRiskAgent",
@@ -526,7 +547,7 @@
             "agent": "ForecastRainfallAgent",
             "risk": "WATCH",
             "weighted_score": 2.0,
-            "summary": "Forecast precipitation in next 48h: 22.4 mm",
+            "summary": "Forecast precipitation in next 48h: 25.2 mm",
             "valley": "Kumrat"
           },
           {
